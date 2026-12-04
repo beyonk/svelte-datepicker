@@ -11,7 +11,13 @@
     "test": "vitest run"
   },
   "packageManager": "pnpm@12.9.1",
-  "repository": "https://github.com/beyonk/svelte-datepicker.git",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beyonk/svelte-datepicker.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "devEngines": {
     "runtime": {
       "name": "node",
