@@ -16,8 +16,7 @@
     "url": "git+https://github.com/beyonk/svelte-datepicker.git"
   },
   "publishConfig": {
-    "access": "public",
-    "registry": "https://registry.npmjs.org"
+    "access": "public"
   },
   "devEngines": {
     "runtime": {
